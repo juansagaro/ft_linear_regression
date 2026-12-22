@@ -1,7 +1,7 @@
 import json
 import sys
 
-THETAS_FILE = "thetas.json"
+THETAS_FILE = "data/thetas.json"
 
 def load_thetas(filename: str = THETAS_FILE) -> tuple[float, float]:
     """Load theta0 and theta1 from a JSON file. Defaults to (0.0, 0.0)."""

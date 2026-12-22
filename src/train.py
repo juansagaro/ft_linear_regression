@@ -2,7 +2,10 @@ import csv
 import json
 import sys
 
-def load_data(path="data.csv"):
+DATA_FILE = "data/data.csv"
+THETAS_FILE = "data/thetas.json"
+
+def load_data(path: str = DATA_FILE):
     km = []
     price = []
 
@@ -65,7 +68,7 @@ def denormalize(theta0, theta1, km_min, km_max):
     theta0_real = theta0 - (theta1_real * km_min)
     return theta0_real, theta1_real
 
-def save_thetas(theta0, theta1, path="thetas.json"):
+def save_thetas(theta0, theta1, path: str = THETAS_FILE):
     with open(path, "w") as f:
         json.dump({"theta0": theta0, "theta1": theta1}, f, indent=2)
 
